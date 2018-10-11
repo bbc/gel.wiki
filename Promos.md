@@ -1,4 +1,4 @@
-# Productions Implementations
+# Survey of Production Implementations
 
 These are examples of Promos we've observed in the wild.
 
@@ -8,7 +8,7 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 
 ### Looks like
 
-![screenshot of BBC three cards](https://www.dropbox.com/s/g68r0n47q3jmv7h/Screenshot%202018-10-11%2015.36.14.png?raw=1)
+![screenshot of BBC three cards](https://www.dropbox.com/s/sjwhf6ydvhb9xy2/bbcthree.jpg?raw=1)
 
 ### HTML outline (generalised)
 
@@ -38,7 +38,7 @@ Seen here: <https://www.bbc.co.uk/iplayer/episode/p06mns2n/believer>
 
 ### Looks like
 
-![screenshot of promo cards on iPlayer](https://www.dropbox.com/s/5j6b51rjre5qs73/Screenshot%202018-10-11%2016.35.01.png?raw=1)
+![screenshot of promo cards on iPlayer](https://www.dropbox.com/s/s1d7yo34i8q37ld/iplayer.jpg?raw=1)
 
 ### HTML outline (generalised)
 
@@ -72,7 +72,7 @@ Seen here: <https://www.bbc.com/bitesize>
 
 ### Looks like
 
-![screenshot of promo cards on Bitesize](https://www.dropbox.com/s/e7yesd3mdgm58sp/Screenshot%202018-10-11%2016.43.14.png?raw=1)
+![screenshot of promo cards on Bitesize](https://www.dropbox.com/s/zqfpm6lbwi2jkre/bitesize.jpg?raw=1)
 
 ### HTML outline (generalised)
 
