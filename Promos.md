@@ -1,6 +1,6 @@
-# Example Implementations
+# Productions Implementations
 
-Promos and Cards observed in the wild, not necessarily examples of best (or even worst) ways to do it!
+These are examples of Promos we've observed in the wild.
 
 ## BBC Three
 
@@ -63,5 +63,34 @@ Seen here: <https://www.bbc.co.uk/iplayer/episode/p06mns2n/believer>
             ...
         </li>
     </ul>
+</div>
+```
+
+## Bitesize
+
+Seen here: <https://www.bbc.com/bitesize>
+
+### Looks like
+
+![screenshot of promo cards on Bitesize](https://www.dropbox.com/s/e7yesd3mdgm58sp/Screenshot%202018-10-11%2016.43.14.png?raw=1)
+
+### HTML outline (generalised)
+
+```html
+<div>
+    <h2>
+    <div>
+        <div>
+            <a>
+                <img>
+                <h2>
+                <p>
+                <h5>
+            </a>
+        </div>
+        <div>
+            ...
+        </div>
+    </div>
 </div>
 ```
