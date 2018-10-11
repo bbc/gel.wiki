@@ -1,5 +1,9 @@
 # Survey of Production Implementations
 
+A **Promo** is a snippet of content which links to a full piece of content elsewhere on the BBC site or app.
+
+Documented here: <https://www.bbc.co.uk/gel/guidelines/promos>
+
 These are examples of Promos we've observed in the wild.
 
 ## BBC Three
@@ -32,7 +36,7 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 </div>
 ```
 
-## iPlayer Episodes
+## iPlayer Episode
 
 Seen here: <https://www.bbc.co.uk/iplayer/episode/p06mns2n/believer>
 
