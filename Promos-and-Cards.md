@@ -1,6 +1,6 @@
 # Example Implementation
 
-Cards observed in the wild, not necessarily examples of best (or even worst) ways to do it!
+Promos and Cards observed in the wild, not necessarily examples of best (or even worst) ways to do it!
 
 ## BBCThree
 
