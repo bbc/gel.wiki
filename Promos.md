@@ -87,7 +87,7 @@ Seen here: <https://www.bbc.com/bitesize>
     <div>
         <div>
             <a>
-                <img alt="Help and advice from fellow students and experts">
+                <img alt="The super-hard Solar System quiz">
                 <h2>
                 <p>
                 <h5>
