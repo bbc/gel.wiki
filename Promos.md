@@ -132,9 +132,6 @@ Seen here: <https://www.bbc.co.uk/academy>
         <div>
             ...
         </div>
-        <div>
-            ...
-        </div>
     </div>
 </section>
 ```
