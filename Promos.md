@@ -35,6 +35,7 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
     </ul>
 </div>
 ```
+† _note: no `alt` attribute found on `img` element_
 
 ## iPlayer Episode
 
@@ -52,7 +53,7 @@ Seen here: <https://www.bbc.co.uk/iplayer/episode/p06mns2n/believer>
     <ul>
         <li>
             <a>
-                <img>
+                <img alt="">
                 <h3>
                 <h4>
             </a>
@@ -86,7 +87,7 @@ Seen here: <https://www.bbc.com/bitesize>
     <div>
         <div>
             <a>
-                <img>
+                <img alt="Help and advice from fellow students and experts">
                 <h2>
                 <p>
                 <h5>
@@ -98,3 +99,5 @@ Seen here: <https://www.bbc.com/bitesize>
     </div>
 </div>
 ```
+
+† _note: text of `alt` attribute duplicates text found in sibling `h2` element_
