@@ -101,3 +101,40 @@ Seen here: <https://www.bbc.com/bitesize>
 ```
 
 † _note: text of `alt` attribute duplicates text found in sibling `h2` element_
+
+## BBC Academy
+
+Seen here: <https://www.bbc.co.uk/academy>
+
+### Looks like
+
+![screen shot of BBC Academy homepage promos](https://www.dropbox.com/s/in11fth2rk3akxp/academy.jpg?raw=1)
+
+### HTML outline (generalised)
+
+```html
+<section>
+    <h2>
+    <div>
+        <div>
+            <a>
+                <figure>
+                    <img alt="">
+                </figure>
+                <h3>
+                <p>
+            </a>
+            <span>
+        </div>
+        <div>
+            ...
+        </div>
+        <div>
+            ...
+        </div>
+        <div>
+            ...
+        </div>
+    </div>
+</section>
+```
