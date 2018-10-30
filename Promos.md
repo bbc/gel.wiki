@@ -142,11 +142,11 @@ Seen here: <http://www.bbc.com/persian>
 
 ### Looks like
 
-![/images/promos/example-bbcpersian2.png]
+[[/images/promos/example-bbcpersian2.png|screen shot of promos on BBc Persian News]]
 
 ### Without JS
 
-![/images/promos/example-bbcpersian2-nojs.png]
+[[/images/promos/example-bbcpersian2-nojs.png|screen shot of promos on BBc Persian News without JS]]
 
 ### HTML outline (generalised)
 
