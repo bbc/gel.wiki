@@ -12,7 +12,7 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 
 ### Looks like
 
-![screenshot of BBC three cards](https://www.dropbox.com/s/sjwhf6ydvhb9xy2/bbcthree.jpg?raw=1)
+[[/images/promos/example-bbcthree.png|screenshot of BBC three cards]]
 
 ### HTML outline (generalised)
 
