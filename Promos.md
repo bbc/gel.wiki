@@ -12,7 +12,7 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 
 ### Looks like
 
-[[/images/promos/example-bbcthree.png|screenshot of BBC three cards]]
+[[/images/promos/example-bbcthree.png|screenshot of BBC three promos]]
 
 ### HTML outline (generalised)
 
@@ -43,7 +43,7 @@ Seen here: <https://www.bbc.co.uk/iplayer/episode/p06mns2n/believer>
 
 ### Looks like
 
-![screenshot of promo cards on iPlayer](https://www.dropbox.com/s/s1d7yo34i8q37ld/iplayer.jpg?raw=1)
+[[/images/promos/example-iplayer.png|screenshot of promo promos on iPlayer]]
 
 ### HTML outline (generalised)
 
