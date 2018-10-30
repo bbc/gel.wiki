@@ -96,7 +96,7 @@ Seen here: <https://www.bbc.co.uk/iplayer/categories/science-and-nature/featured
                 <div>
                     The Ghan: Australia's Greatest Train Journey
                 </div>
-                <div class="class="content-item__info__primary">
+                <div class="content-item__info__primary">
                     All aboard for slow TV
                 </div>
                 <div class="content-item__info__secondary">
