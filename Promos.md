@@ -86,10 +86,25 @@ Seen here: <https://www.bbc.co.uk/iplayer/categories/science-and-nature/featured
     <h2>
     <ul>
         <li>
-            <a>
-                <img alt="">
-                <h3>
-                <h4>
+            <a aria-label="The Ghan: Australia's Greatest Train Journey. Description: Documentary. All aboard for slow TV. Take a visually stunning ride through the outback on Australia's most iconic train. Duration: 180 mins. Available for 28 days.">
+                <picture>
+                    <img alt="">
+                </picture>
+                <div>
+                    Documentary
+                </div>
+                <div>
+                    The Ghan: Australia's Greatest Train Journey
+                </div>
+                <div class="class="content-item__info__primary">
+                    All aboard for slow TV
+                </div>
+                <div class="class="content-item__info__secondary">
+                    Take a visually stunning ride through the outback on Australia's most iconic train.
+                </div>
+                <div>
+                    <span>180 mins</span> <span>Available for 28 days</span>
+                </div> 
             </a>
         </li>
         <li>
