@@ -2,6 +2,8 @@
 
 A **Promo** is a snippet of content which links to a full piece of content elsewhere on the BBC site or app.
 
+[[/images/promos/variations.png|promo variations have link area, heading text, body text and optional icon overlay and fottertext]]
+
 Documented here: <https://www.bbc.co.uk/gel/guidelines/promos>
 
 These are examples of Promos we've observed in the wild.
