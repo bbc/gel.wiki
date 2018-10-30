@@ -197,4 +197,4 @@ Seen here: <http://www.bbc.com/persian>
 </div>
 ```
 
-† _note: the anchor is only wrapping the `H3` in the source code, but JS is used to apply it to the entire parent `DIV` in the browser_
+† _note: the anchor is only wrapping the `H3` in the source code, but CSS is used to apply it to the entire parent `DIV` as a click target in the browser_
