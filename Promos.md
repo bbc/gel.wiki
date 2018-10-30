@@ -99,7 +99,7 @@ Seen here: <https://www.bbc.co.uk/iplayer/categories/science-and-nature/featured
                 <div class="class="content-item__info__primary">
                     All aboard for slow TV
                 </div>
-                <div class="class="content-item__info__secondary">
+                <div class="content-item__info__secondary">
                     Take a visually stunning ride through the outback on Australia's most iconic train.
                 </div>
                 <div>
@@ -119,6 +119,8 @@ Seen here: <https://www.bbc.co.uk/iplayer/categories/science-and-nature/featured
     </ul>
 </div>
 ```
+
+† _note: iplayer visually provide a primary and secondary view of the promo, based on a rollover interaction_
 
 ## Bitesize
 
