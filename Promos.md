@@ -135,3 +135,49 @@ Seen here: <https://www.bbc.co.uk/academy>
     </div>
 </section>
 ```
+
+## BBC Persian
+
+Seen here: <http://www.bbc.com/persian>
+
+### Looks like
+
+![/images/promos/example-bbcpersian2.png]
+
+### Without JS
+
+![/images/promos/example-bbcpersian2-nojs.png]
+
+### HTML outline (generalised)
+
+```html
+<div>
+    <h2>
+    <div>
+        <div>
+            <img alt="اربعین">
+        </div>
+        <div>
+            <a>
+                <h3>اربعین؛ هزینه های سیاسی و اجتماعی</h3>
+            </a>
+            <p>
+                ...
+            </p>
+            <div>
+                <ul>
+                    <li>...</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div>
+        ...
+    </div>
+    <div>
+        ...
+    </div>
+</div>
+```
+
+† _note: the anchor is only wrapping the `H3` in the source code, but JS is used to apply it to the entire parent `DIV` in the browser_
