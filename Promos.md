@@ -37,13 +37,47 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 ```
 † _note: no `alt` attribute found on `img` element_
 
+## BBC Academy
+
+Seen here: <https://www.bbc.co.uk/academy>
+
+### Looks like
+
+[[/images/promos/example-bbcacademy.png|screenshot of promos on Academy]]
+
+### HTML outline (generalised)
+
+```html
+<section>
+    <h2>
+    <div>
+        <div>
+            <a>
+                <figure>
+                    <img alt="">
+                </figure>
+                <h3>
+                <p>
+            </a>
+            <span>
+        </div>
+        <div>
+            ...
+        </div>
+        <div>
+            ...
+        </div>
+    </div>
+</section>
+```
+
 ## iPlayer
 
 Seen here: <https://www.bbc.co.uk/iplayer/categories/science-and-nature/featured>
 
 ### Looks like
 
-[[/images/promos/example-iplayer.png|screenshot of promo promos on iPlayer]]
+[[/images/promos/example-bbciplayer.png|screenshot of promo promos on iPlayer]]
 
 ### HTML outline (generalised)
 
@@ -77,7 +111,7 @@ Seen here: <https://www.bbc.com/bitesize>
 
 ### Looks like
 
-![screenshot of promo cards on Bitesize](https://www.dropbox.com/s/zqfpm6lbwi2jkre/bitesize.jpg?raw=1)
+[[/images/promos/example-bbcbitesize.png|screenshot of promos on Bitesize]]
 
 ### HTML outline (generalised)
 
@@ -101,40 +135,6 @@ Seen here: <https://www.bbc.com/bitesize>
 ```
 
 † _note: text of `alt` attribute duplicates text found in sibling `h2` element_
-
-## BBC Academy
-
-Seen here: <https://www.bbc.co.uk/academy>
-
-### Looks like
-
-![screen shot of BBC Academy homepage promos](https://www.dropbox.com/s/in11fth2rk3akxp/academy.jpg?raw=1)
-
-### HTML outline (generalised)
-
-```html
-<section>
-    <h2>
-    <div>
-        <div>
-            <a>
-                <figure>
-                    <img alt="">
-                </figure>
-                <h3>
-                <p>
-            </a>
-            <span>
-        </div>
-        <div>
-            ...
-        </div>
-        <div>
-            ...
-        </div>
-    </div>
-</section>
-```
 
 ## BBC Persian
 
