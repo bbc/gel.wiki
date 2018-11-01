@@ -12,7 +12,7 @@ Seen here: <https://www.bbc.co.uk/academy/en>
 
 ### Looks like
 
-[[/images/pockets/example-academy.png|screenshot of BBC Academy pocket]]
+[[/images/pockets/example-bbcacademy.png|screenshot of BBC Academy pocket]]
 
 ### HTML outline (generalised)
 
