@@ -23,7 +23,7 @@ The generated output can be included in a web page like so:
 When building a new component documentation page, add a JS file to the following folder, for example:
 
 ```
-src/_includes/js/components/_gel-mynewcomponent.js
+src/_includes/js/components/gel-mynewcomponent.js
 ```
 
 All src JS files in `src/_includes/js/components` will then get compiled into a single JS output file.
