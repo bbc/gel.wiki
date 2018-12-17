@@ -2,7 +2,7 @@
 
 For the sake of demonstrating the steps, this document assume you are adding a new document for an imaginary "MyComponent" page to the site.
 
-## Create the copy
+## 1. Create the copy
 
 The documentation source format is MarkDown. These files live in the `src/components/` folder.
 
@@ -61,4 +61,29 @@ Describe further research here.
 
 [^1]: "Some cool research" by Some Person, <https://example.com/the/link/goes/here>
 [^2]: "And so forth..." by And So On...
+```
+
+## 2. Create the demo
+
+Demo files are formatted as HTML (with some optional YAML head matter allowed). These files live in the `src/components/demos/` folder.
+
+```
+$ touch src/components/demos/mycomponent.html
+  touch src/components/demos/mycomponent.html
+```
+
+The format of any demo file is like the following:
+
+```
+---
+title: MyComponent
+---
+
+<div>
+
+  <h3>My Component</h3>
+
+  <!-- put your awesome demo here -->
+
+</div>
 ```
