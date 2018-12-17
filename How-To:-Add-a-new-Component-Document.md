@@ -127,7 +127,7 @@ $ npm run sass && npm run build
 
 ### Adding JS
 
-Component behaviours are formatted as JS files. These styles for all components live in the `src/_includes/js/components/` folder.
+Component behaviours are formatted as JS files. The behaviours for all components live in the `src/_includes/js/components/` folder.
 
 ```bash
 $ touch src/_includes/js/components/gel-mycomponent.js
