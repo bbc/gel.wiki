@@ -6,14 +6,14 @@ For the sake of demonstrating the steps, this document assume you are adding a n
 
 The documentation source format is MarkDown. These files live in the `src/components/` folder.
 
-```
+```bash
 $ touch src/components/mycomponent.md
   touch src/components/mycomponent.md
 ```
 
 The format of any component MD file is like the following:
 
-```
+```markdown
 ---
 title: MyComponent
 summary: Add a summary of MyComponent here.
@@ -67,14 +67,14 @@ Describe further research here.
 
 Demo files are formatted as HTML (with some optional YAML head matter allowed). These files live in the `src/components/demos/` folder.
 
-```
+```bash
 $ touch src/components/demos/mycomponent.html
   touch src/components/demos/mycomponent.html
 ```
 
 The format of any demo file is like the following:
 
-```
+```html
 ---
 title: MyComponent
 ---
@@ -94,22 +94,25 @@ In the very likely event that your new component uses CSS and JS to do _its thin
 
 ### Adding SASS
 
-```
+Component styles are formatted as SCSS files. The styles for all components must be added to the `src/_includes/scss/components/` folder. 
+
+```bash
 $ touch src/_includes/scss/components/_gel-mycomponent.scss
   touch src/_includes/scss/components/_gel-mycomponent.scss
 ```
 
 You will add all your new component's SCSS to that file.
 
-```
+```css
+// for example...
 .gel-mycomponent {
     z-index: 42;
 }
 ```
 
-But that alone will not include it in the `gelui.css` output; for that you will need to add the following single line to the bottom of `src/_includes/scss/gelui.scss`.
+But that alone will not include your component's styles into the `gelui.css` output; for that you will need to add a single line to the bottom of `src/_includes/scss/gelui.scss`.
 
-```
+```sass
 @import "components/gel-mycomponent";
 ```
 
@@ -117,6 +120,57 @@ While you have that file open, notice all the libraries and other components tha
 
 Now, when you next run the SASS-build step of the project, you will find all your new component's awesome CSS will be included in the `gelui.css` output file!
 
+```bash
+$ npm run sass && npm run build
+  ...
 ```
-npm run sass
+
+### Adding JS
+
+Component behaviours are formatted as JS files. These styles for all components must be added to the `src/_includes/js/components/` folder.
+
+```bash
+$ touch src/_includes/js/components/gel-mycomponent.js
+  touch src/_includes/js/components/gel-mycomponent.js
+```
+
+You will add all your new component's JS to that file. The following is a good template to follow...
+
+```javascript
+/**
+ * MyComponent
+ * @namespace gelui
+ * @method gelui.MyComponent.init - This is how to initialise me.
+ */
+
+(function() {
+  var g = window.gelui || {};
+  var self = g.MyComponent = {};
+  
+  self.init = function() {
+    // all the awesome MyComponent behaviour goes here
+  }
+
+  // you can add more methods here if you really need to...
+
+  // and finaly
+  if (!window.gelui) { window.gelui = g; }
+})();
+```
+
+Now, when you next run the JS-build step of the project, you will find all your new component's awesome JS will be included in the `gelui.js` output file!
+
+```bash
+$ npm run js && npm run build
+  ...
+```
+
+In your page demo you can now call the methods you built above.
+
+```html
+<script type="text/javascript">
+  document.addEventListener('DOMContentLoaded', function(event) {
+    window.gelui && gelui.MyComponent.init();
+  });
+</script>
 ```
