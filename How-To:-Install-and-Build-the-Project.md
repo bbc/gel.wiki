@@ -13,7 +13,7 @@ $ npm -v
   6.4.1
 ```
 
-## Clone the repo
+## 1. Clone the repo
 
 You'll need SSH access to GitHub, and permission to read [the `bbc/code-gel` repo](https://github.com/bbc/code-gel). The following is the [recommended way of testing your SSH access to GitHub](https://help.github.com/articles/testing-your-ssh-connection/):
 
@@ -34,14 +34,14 @@ $ ls
   _site/             docs/              package.json
 ```
 
-## Install the NPM dependencies
+## 2. Install the NPM dependencies
 
 ```
 $ npm install && npm link
   ...
 ```
 
-Note that the build scripts will require a SASS binary to be installed. If you don't already have the `node-sass` package installed the above step will be compile and install for you.
+Note that the build scripts will require a SASS binary to be installed. If you don't already have the `node-sass` package installed the above step will try to compile and install it for you.
 
 ```
   ...
@@ -51,7 +51,7 @@ Note that the build scripts will require a SASS binary to be installed. If you d
   ...
 ```
 
-## Build the project
+## 3. Build the project
 
 Initially you will want to check that all the build steps work by running the following three commands:
 
