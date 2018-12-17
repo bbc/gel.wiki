@@ -1,6 +1,6 @@
 ## Example walkthrough
 
-For the sake of demonstrating the steps, this document assume you are adding a new document for an imaginary "MyComponent" page to the site.
+For the sake of demonstrating the steps, this document assumes you are adding a new document for an imaginary "MyComponent" page to the site.
 
 ## 1. Create the copy page
 
@@ -55,7 +55,7 @@ List related accessibility guidelines here.
 
 ## Related research
 
-Describe further research here.
+Describe related research here.
 
 ### Further reading, elsewhere on the Web
 
