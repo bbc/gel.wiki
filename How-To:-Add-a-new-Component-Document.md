@@ -87,3 +87,36 @@ title: MyComponent
 
 </div>
 ```
+
+## 3. Add some SASS and JS
+
+In the very likely event that your new component uses CSS and JS to do _its thing_, then you will need to hook a SASS file and a JS file into the build too. Note that the goal is to have _all_ components get their styles and behaviours compiled into shared files. As a result, the build script will output `static/css/gelui.css` and `static/js/gelui.js` at the end. The following steps will cause your new component's CSS and JS to be included in those files.
+
+### Adding SASS
+
+```
+$ touch src/_includes/scss/components/_gel-mycomponent.scss
+  touch src/_includes/scss/components/_gel-mycomponent.scss
+```
+
+You will add all your new component's SCSS to that file.
+
+```
+.gel-mycomponent {
+    z-index: 42;
+}
+```
+
+But that alone will not include it in the `gelui.css` output; for that you will need to add the following single line to the bottom of `src/_includes/scss/gelui.scss`.
+
+```
+@import "components/gel-mycomponent";
+```
+
+While you have that file open, notice all the libraries and other components that are included there. Any variables and mixins defined in any of those files will naturally be made available to your `src/_includes/scss/components/_gel-mycomponent.scss` code.
+
+Now, when you next run the SASS-build step of the project, you will find all your new component's awesome CSS will be included in the `gelui.css` output file!
+
+```
+npm run sass
+```
