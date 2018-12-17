@@ -61,7 +61,7 @@ npm run js && npm run sass && npm run build
 
 ## Preview the project
 
-Running a little local server will allow you to most easily preview what the generated documentation will look like on a production server. There's nothing magical about this, the generated files are all just plain-old flat HTML, CSS, JS, and image files sitting in a folder. You are free to use [any static file server you like](https://www.npmjs.com/search?q=static%20server), but for the purposes of this document I'll use the [serve package](https://www.npmjs.com/package/serve).
+Running a little local web server will allow you to easily preview what the generated site will look like on a production server. There's nothing magical about this, the generated files are all just plain-old HTML, CSS, JS, and image files sitting in a folder. You are free to use [any static file server you like](https://www.npmjs.com/search?q=static%20server), but for the purposes of this document I'll use the [serve package](https://www.npmjs.com/package/serve).
 
 ```
 $ cd ~/workspace/code-gel
@@ -69,4 +69,8 @@ $ serve
   2018/12/17 14:21:37 Serving ./ at http://localhost:8888/
 ```
 
-Now you can open up your favourite web browser and navigate to a component page, like `http://localhost:8888/code-gel/components/hello-world/`.
+Note the port number in the log message above (`8888` in this particular case).
+
+Now you can open up your favourite web browser and navigate to a component page at `localhost`...
+
+`http://localhost:8888/code-gel/components/hello-world/`
