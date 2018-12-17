@@ -2,7 +2,7 @@
 
 For the sake of demonstrating the steps, this document assume you are adding a new document for an imaginary "MyComponent" page to the site.
 
-## 1. Create the copy
+## 1. Create the copy page
 
 The documentation source format is MarkDown. These files live in the `src/components/` folder.
 
@@ -13,7 +13,7 @@ $ touch src/components/mycomponent.md
 
 The format of any component MD file is like the following:
 
-```markdown
+```html
 ---
 title: MyComponent
 summary: Add a summary of MyComponent here.
@@ -63,7 +63,7 @@ Describe further research here.
 [^2]: "And so forth..." by And So On...
 ```
 
-## 2. Create the demo
+## 2. Create the demo page
 
 Demo files are formatted as HTML (with some optional YAML head matter allowed). These files live in the `src/components/demos/` folder.
 
@@ -94,7 +94,7 @@ In the very likely event that your new component uses CSS and JS to do _its thin
 
 ### Adding SASS
 
-Component styles are formatted as SCSS files. The styles for all components must be added to the `src/_includes/scss/components/` folder. 
+Component styles are formatted as SCSS files. The styles for all components live in the `src/_includes/scss/components/` folder. 
 
 ```bash
 $ touch src/_includes/scss/components/_gel-mycomponent.scss
@@ -110,7 +110,7 @@ You will add all your new component's SCSS to that file.
 }
 ```
 
-But that alone will not include your component's styles into the `gelui.css` output; for that you will need to add a single line to the bottom of `src/_includes/scss/gelui.scss`.
+But that alone will not include your component's styles into the `gelui.css` output; for that you will need to add a single line to the **bottom** of `src/_includes/scss/gelui.scss`.
 
 ```sass
 @import "components/gel-mycomponent";
@@ -127,7 +127,7 @@ $ npm run sass && npm run build
 
 ### Adding JS
 
-Component behaviours are formatted as JS files. These styles for all components must be added to the `src/_includes/js/components/` folder.
+Component behaviours are formatted as JS files. These styles for all components live in the `src/_includes/js/components/` folder.
 
 ```bash
 $ touch src/_includes/js/components/gel-mycomponent.js
@@ -165,7 +165,7 @@ $ npm run js && npm run build
   ...
 ```
 
-In your page demo you can now call the methods you built above.
+In your demo you can now call the methods you built above.
 
 ```html
 <script type="text/javascript">
@@ -174,3 +174,5 @@ In your page demo you can now call the methods you built above.
   });
 </script>
 ```
+
+_... magic!_
