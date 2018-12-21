@@ -20,12 +20,12 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 
 ```html
 <div>
-    <h2>
+    <h2>Editor's Picks</h2>
     <ul>
         <li>
             <a>
                 <img>
-                <h3>
+                <h3>'Playing rugby helped me accept being gay'</h3>
             </a>
         </li>
         <li>
@@ -136,14 +136,14 @@ Seen here: <https://www.bbc.com/bitesize>
 
 ```html
 <div>
-    <h2>
+    <h2>Space week</h2>
     <div>
         <div>
             <a>
                 <img alt="The super-hard Solar System quiz">
-                <h2>
-                <p>
-                <h5>
+                <h2>The super-hard Solar System quiz</h2>
+                <p>...</p>
+                <h5>TOPICAL</h5>
             </a>
         </div>
         <div>
@@ -162,10 +162,6 @@ Seen here: <http://www.bbc.com/persian>
 ### Looks like
 
 [[/images/promos/example-bbcpersian2.png|screen shot of promos on BBc Persian News]]
-
-### Without JS
-
-[[/images/promos/example-bbcpersian2-nojs.png|screen shot of promos on BBc Persian News without JS]]
 
 ### HTML outline (generalised)
 
