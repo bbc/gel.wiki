@@ -143,7 +143,7 @@ Seen here: <https://www.bbc.com/bitesize>
                 <img alt="The super-hard Solar System quiz">
                 <h2>The super-hard Solar System quiz</h2>
                 <p>...</p>
-                <h5>Topical</h5>
+                <h5>TOPICAL</h5>
             </a>
         </div>
         <div>
