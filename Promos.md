@@ -163,10 +163,6 @@ Seen here: <http://www.bbc.com/persian>
 
 [[/images/promos/example-bbcpersian2.png|screen shot of promos on BBc Persian News]]
 
-### Without JS
-
-[[/images/promos/example-bbcpersian2-nojs.png|screen shot of promos on BBc Persian News without JS]]
-
 ### HTML outline (generalised)
 
 ```html
