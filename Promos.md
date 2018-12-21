@@ -231,3 +231,43 @@ Seen here: <https://www.bbc.co.uk/news>
 ```
 
 † _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
+
+## BBC Weather
+
+Seen here: <https://www.bbc.co.uk/weather>
+
+### Looks like
+
+[[/images/promos/example-bbcweather.png|screenshot of promos on Weather]]
+
+### HTML outline (generalised)
+
+```html
+<div>
+    <h2>Features</h2>
+
+    <div class="gs-c-promo">
+        <div class="gs-c-promo-image">
+            <img src="_104901859_ukweatherwatchers18.jpg" alt="Weather for the Week Ahead">
+        </div>
+        <div class="gs-c-promo-body">
+            <a class="gs-c-promo-heading" href="/weather/features/46642152">
+                <h3>Weather for the Week Ahead</h3>
+            </a>
+            <p class="gs-c-promo-summary">
+                Rain for some over the next few days. But what does the weather have in store for Christmas Day? Chris Fawkes has the festive forecast.
+            </p>
+        </div>
+    </div>
+
+    <div class="gs-c-promo">
+        ...
+    </div>
+
+    <div class="gs-c-promo">
+        ...
+    </div>
+</div>
+```
+
+† _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
