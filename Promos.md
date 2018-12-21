@@ -20,12 +20,12 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
 
 ```html
 <div>
-    <h2>
+    <h2>Editor's Picks</h2>
     <ul>
         <li>
             <a>
                 <img>
-                <h3>
+                <h3>'Playing rugby helped me accept being gay'</h3>
             </a>
         </li>
         <li>
