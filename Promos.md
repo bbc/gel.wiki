@@ -199,4 +199,39 @@ Seen here: <http://www.bbc.com/persian>
 </div>
 ```
 
-† _note: the anchor is only wrapping the `H3` in the source code, but CSS is used to apply it to the entire parent `DIV` as a click target in the browser_
+† _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
+
+## BBC News
+
+Seen here: <https://www.bbc.co.uk/news>
+
+### Looks like
+
+[[/images/promos/example-bbcnews.png|screenshot of promos on News]]
+
+### HTML outline (generalised)
+
+```html
+<div>
+    <h2>Gatwick Airport shutdown</h2>
+    
+    <div>
+        <div class="gs-c-promo-image">
+            <img src="_104617027_mediaitem104617026.jpg" alt="Drone">
+        </div>
+        <div class="gs-c-promo-body">
+            <a href="/news/technology-46632892">
+                <h3>How can a drone cause so much chaos?</h3>
+            </a>
+        </div>
+    </div>
+    <div>
+        ...
+    </div>
+    <div>
+        ...
+    </div>
+</div>
+```
+
+† _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
