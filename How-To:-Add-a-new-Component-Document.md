@@ -47,7 +47,7 @@ Example implementations are intended to demonstrate **what needs to be achieved*
 
 <include src="components/demos/mycomponent.html">
 
-<p><a class="gel-button gel-button--dark gel-long-primer-bold" href="../demos/mycomponent/" target="_new">Open in new window <svg class="gel-button__icon gel-icon gel-icon--text"><use xlink:href="/code-gel/static/images/gel-icons-core-set.svg#gel-icon-external-link" style="fill:undefined;"></use></svg></a></p>
+<cta label="Open in new window" href="../demos/mycomponent/">
 
 ## Related accessibility guidelines
 
