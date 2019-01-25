@@ -1,1 +1,1 @@
-Welcome to the code-gel wiki!
+Welcome to the GEF Docs wiki!
