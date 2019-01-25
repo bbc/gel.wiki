@@ -15,7 +15,7 @@ $ npm -v
 
 ## 1. Clone the repo
 
-You'll need SSH access to GitHub, and permission to read [the `bbc/code-gel` repo](https://github.com/bbc/code-gel). The following is the [recommended way of testing your SSH access to GitHub](https://help.github.com/articles/testing-your-ssh-connection/):
+You'll need SSH access to GitHub, and permission to read [the `bbc/gef-docs` repo](https://github.com/bbc/gef-docs). The following is the [recommended way of testing your SSH access to GitHub](https://help.github.com/articles/testing-your-ssh-connection/):
 
 ```
 $ ssh -T git@github.com
@@ -26,11 +26,11 @@ Ready to go?
 
 ```
 $ cd ~/workspace
-$ git clone git@github.com:bbc/code-gel.git
-  Cloning into 'code-gel'...
-$ cd code-gel
+$ git clone git@github.com:bbc/gef-docs.git
+  Cloning into 'gef-docs'...
+$ cd gef-docs
 $ ls
-  README.md          code-gel@          package-lock.json  src/
+  README.md          gef-docs@          package-lock.json  src/
   _site/             docs/              package.json
 ```
 
@@ -45,7 +45,7 @@ Note that the build scripts will require a SASS binary to be installed. If you d
 
 ```
   ...
-  Binary found at /Users/username/workspace/code-gel/node_modules/node-sass/vendor/darwin-x64-57/binding.node
+  Binary found at /Users/username/workspace/gef-docs/node_modules/node-sass/vendor/darwin-x64-57/binding.node
   Testing binary
   Binary is fine
   ...
@@ -64,7 +64,7 @@ npm run js && npm run sass && npm run build
 Running a little local web server will allow you to easily preview what the generated site will look like on a production server. There's nothing magical about this, the generated files are all just plain-old HTML, CSS, JS, and image files sitting in a folder. You are free to use [any static file server you like](https://www.npmjs.com/search?q=static%20server), but for the purposes of this document I'll use the [serve package](https://www.npmjs.com/package/serve).
 
 ```
-$ cd ~/workspace/code-gel
+$ cd ~/workspace/gef-docs
 $ serve
   2018/12/17 14:21:37 Serving ./ at http://localhost:8888/
 ```
@@ -73,4 +73,4 @@ Note the port number in the log message above (`8888` in this particular case).
 
 Now you can open up your favourite web browser and navigate to a component page at `localhost`...
 
-`http://localhost:8888/code-gel/components/hello-world/`
+`http://localhost:8888/gef-docs/components/hello-world/`
