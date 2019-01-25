@@ -37,7 +37,7 @@ Seen here: <https://www.bbc.co.uk/bbcthree#best-of-grid-header>
     </ul>
 </div>
 ```
-† _note: no `alt` attribute found on `img` element_
+_NB no `alt` attribute found on `img` element_
 
 ## BBC Academy
 
@@ -122,7 +122,7 @@ Seen here: <https://www.bbc.co.uk/iplayer/categories/science-and-nature/featured
 </div>
 ```
 
-† _note: iplayer visually provide a primary and secondary view of the promo, based on a rollover interaction_
+_NB iplayer visually provide a primary and secondary view of the promo, based on a rollover interaction_
 
 ## Bitesize
 
@@ -153,7 +153,7 @@ Seen here: <https://www.bbc.com/bitesize>
 </div>
 ```
 
-† _note: text of `alt` attribute duplicates text found in sibling `h2` element_
+_NB text of `alt` attribute duplicates text found in sibling `h2` element_
 
 ## BBC Persian
 
@@ -195,7 +195,7 @@ Seen here: <http://www.bbc.com/persian>
 </div>
 ```
 
-† _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
+_NB the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
 
 ## BBC News
 
@@ -230,7 +230,7 @@ Seen here: <https://www.bbc.co.uk/news>
 </div>
 ```
 
-† _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
+_NB the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
 
 ## BBC Weather
 
@@ -270,4 +270,4 @@ Seen here: <https://www.bbc.co.uk/weather>
 </div>
 ```
 
-† _note: the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
+_NB the anchor element is only wrapping the `H3` in the source code, but CSS is used to position it over the entire parent `DIV` as a click target in the browser_
