@@ -56,7 +56,13 @@ Note that the build scripts will require a SASS binary to be installed. If you d
 Initially you will want to check that all the build steps work by running the following three commands:
 
 ```
-npm run js && npm run sass && npm run build
+npm run js && npm run sass && npm run html
+```
+
+Or, more succinctly:
+
+```
+npm run build
 ```
 
 ## Preview the project
