@@ -8,5 +8,5 @@ What are we working on next?
 1. Maps (infographics)
 1. Embedded content
 1. Web Article Page
-1. Web Portal Page
+1. Web Index Page (Portal)
 1. Search
