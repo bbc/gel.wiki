@@ -1,12 +1,12 @@
 What are we working on next?
 
-* Web Article Page
-* Web Portal Page
-* Search
-* Icons and Emoji
-* Maps (infographics)
-* Data Tables
-* Embedded content
-* Lazy-loading content
-* Managing and indication focus
-* Custom form controls
+1. Custom form controls
+1. Managing and indication focus
+1. Lazy-loading content
+1. Icons and Emoji
+1. Data Tables
+1. Maps (infographics)
+1. Embedded content
+1. Web Article Page
+1. Web Portal Page
+1. Search
