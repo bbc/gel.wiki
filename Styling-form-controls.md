@@ -4,6 +4,24 @@ Parts of this could be recycled from https://bbc.github.io/a11y-tutorials/forms/
 
 **NB** GEL does not currently have a guidance of styling form controls.
 
+## Examples
+
+### Sign In
+
+Found at: https://account.bbc.com/signin
+
+### Writers Room
+
+Found at: https://writersroom.external.bbc.co.uk/login
+
+### Audience Tours
+
+Found at: https://www.audiencetours.co.uk/bookings/day/?eventconfig=28
+
+### Careers Hub
+
+Found at: https://careershub.bbc.co.uk/members/?
+
 ## Related reading
 
 * https://a11y-style-guide.com/style-guide/section-forms.html
