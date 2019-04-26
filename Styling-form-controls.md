@@ -38,6 +38,14 @@ Found here: https://www.bbc.co.uk/500wordscompetition/login
 
 [[/images/forms/500words.jpg]]
 
+### Blue Peter Badge
+
+Found here: https://www.bbc.co.uk/cbbc/shows/blue-peter/badge-card-application
+
+#### Looks like
+
+[[/images/forms/bluepeterform.jpg]]
+
 ### The Pitch
 
 Found here: https://pitch.bbc.co.uk/SupplierRegistration.aspx
