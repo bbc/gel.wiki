@@ -38,6 +38,14 @@ Found here: https://www.bbc.co.uk/500wordscompetition/login
 
 [[/images/forms/500words.jpg]]
 
+### The Pitch
+
+Found here: https://pitch.bbc.co.uk/SupplierRegistration.aspx
+
+#### Looks like
+
+[[/images/forms/pitchform.jpg]]
+
 ### Audience Tours
 
 Found at: https://www.audiencetours.co.uk/bookings/day/?eventconfig=28
@@ -53,14 +61,6 @@ Found at: https://careershub.bbc.co.uk/members/?
 #### Looks like
 
 [[/images/forms/careerhubform.jpg]]
-
-### BBC Proms Booking
-
-Found at: https://www.bbc.co.uk/programmes/articles/2zg2SMCjRSk92DdHVngtCSb/bbc-proms-and-london-orchestras-choirs-learning-events/contact
-
-#### Looks like
-
-[[/images/forms/promosbooking.jpg]]
 
 ### Paul O'Grady Contact
 
