@@ -10,6 +10,10 @@ Parts of this could be recycled from https://bbc.github.io/a11y-tutorials/forms/
 
 Found at: https://account.bbc.com/signin
 
+### WatchDog
+
+Found at: https://www.bbc.co.uk/programmes/b006mg74/contact
+
 ### Writers Room
 
 Found at: https://writersroom.external.bbc.co.uk/login
@@ -21,6 +25,14 @@ Found at: https://www.audiencetours.co.uk/bookings/day/?eventconfig=28
 ### Careers Hub
 
 Found at: https://careershub.bbc.co.uk/members/?
+
+### BBC Promos Booking
+
+Found at: https://www.bbc.co.uk/programmes/articles/2zg2SMCjRSk92DdHVngtCSb/bbc-proms-and-london-orchestras-choirs-learning-events/contact
+
+### Paul O'Grady Contact
+
+Found at: https://www.bbc.co.uk/programmes/b03qdy1y/contact
 
 ## Related reading
 
