@@ -1,6 +1,6 @@
 What are we working on next?
 
-1. Custom form controls
+1. Styling form controls
 1. Managing and indication focus
 1. Lazy-loading content
 1. Icons and Emoji
